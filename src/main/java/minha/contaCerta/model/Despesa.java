@@ -4,6 +4,8 @@ import java.math.BigDecimal;
 import java.time.Instant;
 import java.time.LocalDate;
 
+import org.hibernate.annotations.CreationTimestamp;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -40,6 +42,7 @@ public class Despesa {
     private LocalDate dataDespesa;
 
     @Column (name = "data_criacao", nullable = false)
+    @CreationTimestamp 
     private Instant dataCriacao;
 
     @ManyToOne 

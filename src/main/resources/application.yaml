@@ -18,11 +18,16 @@ spring:
     validate-migration-naming: true
     enabled: true
 
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+
   mail:
     host: smtp-relay.brevo.com
     port: 587
     username: ${BREVO_USERNAME}
-    password: ${BREVO_PASSWORD} 
+    password: ${BREVO_PASSWORD}
     properties:
       mail:
         smtp:
@@ -31,10 +36,9 @@ spring:
             enable: true
           debug: true
         debug: true
-  data:
-    redis:
-      host: ${REDIS_HOST:localhost}
-      port: ${REDIS_PORT:6379}
 
 jwt:
   secret: ${JWT_SECRET}
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:3000}

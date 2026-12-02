@@ -2,6 +2,8 @@ package minha.contaCerta.model;
 
 import java.time.Instant;
 
+import org.hibernate.annotations.CreationTimestamp;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
@@ -35,6 +37,7 @@ public class Convite {
     private String codigo;
 
     @Column (name = "data_criacao", nullable = false)
+    @CreationTimestamp 
     private Instant dataCriacao;
 
     @Enumerated (EnumType.STRING)

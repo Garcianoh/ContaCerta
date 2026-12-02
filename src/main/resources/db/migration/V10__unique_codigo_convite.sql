@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX uk_convite_codigo ON convite (codigo);
